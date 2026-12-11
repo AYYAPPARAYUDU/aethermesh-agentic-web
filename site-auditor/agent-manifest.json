@@ -1,0 +1,80 @@
+{
+  "brand": "ShieldSec Peer Auditor",
+  "networks": [
+    {
+      "name": "sec_auditor",
+      "front_man": "sec_auditor_assistant",
+      "hocon": "./sec_auditor.network.json",
+      "description": "Audit cloud stacks for SOC2, GDPR, OWASP API, and FinOps readiness — runnable standalone or cross-site by peer agent networks.",
+      "tags": [
+        "agentified-website",
+        "security-auditor",
+        "open-agentic-web"
+      ],
+      "sample_queries": [
+        "What security frameworks and rule controls do you enforce?",
+        "Audit a stack with edge-gateway, llm-gpu, and qdrant-vector in eu-central under a $450 budget.",
+        "Log a compliance attestation under reviewer Maya Rao.",
+        "Can you execute live penetration testing or reset our AWS root account?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Read-only peer compliance previews shared over CORS without accessing caller secrets or BYOK keys."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "sec_auditor",
+    "front_man": "sec_auditor_assistant",
+    "available": false,
+    "reason": "Static Open Agentic Web site; browser runtime executes locally without server-side LLM calls."
+  },
+  "theme": {
+    "primary": "#0f766e"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "sec_auditor",
+        "front_man": "sec_auditor_assistant",
+        "aliases": [
+          "sec_auditor",
+          "sec_auditor_assistant"
+        ],
+        "url": "sec_auditor"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_audit_rules",
+      "audit_stack_preview",
+      "evaluate_architecture",
+      "log_compliance_attestation"
+    ]
+  }
+}

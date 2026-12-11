@@ -1,0 +1,84 @@
+{
+  "brand": "AetherMesh Cloud Architect",
+  "networks": [
+    {
+      "name": "cloud_architect",
+      "front_man": "cloud_architect_assistant",
+      "hocon": "./cloud_architect.network.json",
+      "description": "Design live cloud & AI stacks, simulate monthly spend and p95 latency, consult ShieldSec peer compliance auditor over CORS, and provision confirmed blueprints.",
+      "tags": [
+        "agentified-website",
+        "cloud-architect",
+        "finops",
+        "open-agentic-web"
+      ],
+      "sample_queries": [
+        "What cloud services and deployment regions are available right now?",
+        "Add one Dedicated LLM Inference Node and one Redis Semantic Cache to my stack.",
+        "Ask ShieldSec Peer Auditor to check my current stack for SOC2 and GDPR compliance.",
+        "Provision a simulated staging blueprint for project AetherPilot.",
+        "Can you execute real AWS Terraform apply or bill my credit card?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "http://127.0.0.1:8091"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Contacts only verified allowlisted peer agent sites after explicit visitor consent, isolating BYOK keys and sly_data on caller origin."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "cloud_architect",
+    "front_man": "cloud_architect_assistant",
+    "available": false,
+    "reason": "Static Open Agentic Web site; runs completely client-side in the visitor's browser."
+  },
+  "theme": {
+    "primary": "#2563eb"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "cloud_architect",
+        "front_man": "cloud_architect_assistant",
+        "aliases": [
+          "cloud_architect",
+          "cloud_architect_assistant"
+        ],
+        "url": "cloud_architect"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_cloud_state",
+      "add_service",
+      "set_service_quantities",
+      "deploy_demo_blueprint"
+    ]
+  }
+}

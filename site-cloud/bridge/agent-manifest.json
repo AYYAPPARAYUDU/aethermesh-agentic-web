@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "cloud_architect"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

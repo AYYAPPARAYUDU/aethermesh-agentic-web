@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "cloud_architect",
+  "front_man": "cloud_architect_assistant",
+  "available": false,
+  "reason": "Static Open Agentic Web site; runs completely client-side in the visitor's browser."
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AetherMesh Cloud Architect Studio — Open Agentic Web</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232563eb'/%3E%3Cpath d='M8 22L16 8l8 14H8z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <div class="hero-top">
+        <span class="eyebrow">Open Agentic Web // MVP Spec 0.3 Interoperable Studio</span>
+        <nav class="protocol-links" aria-label="Published Open Agentic Artifacts">
+          <a class="proto-chip" href="agent-manifest.json" target="_blank">agent-manifest.json</a>
+          <a class="proto-chip" href="cloud_architect.network.json" target="_blank">cloud_architect.network.json</a>
+          <a class="proto-chip" href="links.json" target="_blank">links.json</a>
+          <a class="proto-chip" href=".well-known/nsdeploy.json" target="_blank">.well-known/nsdeploy.json</a>
+        </nav>
+      </div>
+      <h1>AetherMesh Cloud Architect Studio</h1>
+      <p class="muted">
+        Build and optimize multi-service Cloud &amp; AI stacks with live SVG topology, FinOps cost simulation, and cross-site compliance auditing against an independent peer agent site (<strong>ShieldSec Peer Auditor</strong>) directly in your browser.
+      </p>
+      <div class="hud-strip">
+        <div class="hud-box">
+          <div class="hud-label">Execution Model</div>
+          <div class="hud-val">100% Client Browser Runtime</div>
+        </div>
+        <div class="hud-box">
+          <div class="hud-label">LLM Key Custody</div>
+          <div id="hud-router" class="hud-val">BYOK Local Isolation</div>
+        </div>
+        <div class="hud-box">
+          <div class="hud-label">Cross-Site Linking</div>
+          <div id="hud-peers" class="hud-val">Allowlisted Peer Policy</div>
+        </div>
+        <div class="hud-box">
+          <div class="hud-label">Registered Actions</div>
+          <div id="hud-actions" class="hud-val">4 Guarded Site Tools</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="workspace-grid">
+      <section aria-labelledby="catalog-heading">
+        <h2 id="catalog-heading">Cloud &amp; AI Service Catalog</h2>
+        <div id="catalog-grid" class="catalog-grid"></div>
+      </section>
+
+      <aside class="sidebar-card" aria-labelledby="stack-heading">
+        <h2 id="stack-heading" style="margin-top:0;">Live Stack &amp; Topology</h2>
+        <div class="topology-box">
+          <svg id="topology-svg" role="img" aria-label="Live Cloud Architecture Topology"></svg>
+        </div>
+
+        <div class="metrics-row">
+          <div class="metric"><span>Monthly Cost</span><strong id="stack-total">$0/mo</strong></div>
+          <div class="metric"><span>Est. p95 Latency</span><strong id="stack-p95">0 ms</strong></div>
+          <div class="metric"><span>Budget Check</span><span id="stack-budget-status" class="status-pill ok">Within Budget</span></div>
+        </div>
+
+        <ul id="stack-list" class="stack-list"></ul>
+
+        <form id="deploy-form" class="form-grid">
+          <label>Deployment Region
+            <select id="cloud-region">
+              <option value="eu-central">eu-central (Frankfurt · GDPR Strict)</option>
+              <option value="us-east">us-east (Virginia · Lowest Base Cost)</option>
+              <option value="ap-south">ap-south (Mumbai · APAC Edge)</option>
+            </select>
+          </label>
+          <label>Monthly Budget Ceiling ($ USD)
+            <input id="cloud-budget" type="number" min="20" max="50000" value="450">
+          </label>
+          <label>Blueprint Project Name
+            <input id="project-name" type="text" placeholder="e.g. AetherPilot" value="AetherPilot">
+          </label>
+          <label>Environment
+            <select id="deploy-env">
+              <option value="staging">staging</option>
+              <option value="production">production</option>
+            </select>
+          </label>
+          <button type="submit" class="btn-deploy">Provision Simulated Blueprint</button>
+          <p id="deploy-status" class="muted" role="status"></p>
+        </form>
+
+        <div id="receipts-list"></div>
+      </aside>
+    </div>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask AetherMesh Cloud Architect</h2>
+      <p>Inspect cloud pricing, optimize AI/cache spend, consult ShieldSec Peer Compliance Auditor, or confirm simulated blueprint deployments.</p>
+      <p class="assistant-note muted">BYOK privacy: your API key stays strictly inside your browser and goes only to your selected inference router — never to this site or peer agent websites.</p>
+      <p id="assistant-status" role="status">Booting Open Agentic Web browser runtime...</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

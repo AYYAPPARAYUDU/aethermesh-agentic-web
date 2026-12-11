@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "sec_auditor",
+      "front_man": "sec_auditor_assistant",
+      "aliases": [
+        "sec_auditor",
+        "sec_auditor_assistant"
+      ],
+      "url": "sec_auditor"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

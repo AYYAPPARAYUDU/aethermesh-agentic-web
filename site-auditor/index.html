@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShieldSec Peer Compliance Auditor — Open Agentic Web</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f766e'/%3E%3Cpath d='M16 5l9 4v7c0 6-4 10-9 12-5-2-9-6-9-12V9l9-4z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="script.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <span class="eyebrow">Open Agentic Web Peer Site // MVP Spec 0.3</span>
+      <h1>ShieldSec Peer Compliance Auditor</h1>
+      <p class="muted">
+        Independent compliance verification node for SOC 2, GDPR, OWASP API, and FinOps guardrails.
+        Publishes <code>agent-manifest.json</code>, <code>sec_auditor.network.json</code>, and CORS read-only bridges so peer agent networks can verify stacks directly in the visitor's browser without ever receiving BYOK keys or private context.
+      </p>
+    </section>
+
+    <section aria-labelledby="standards-title">
+      <h2 id="standards-title">Enforced Standards</h2>
+      <div id="frameworks-grid" class="grid"></div>
+    </section>
+
+    <section class="controls-panel" aria-labelledby="eval-title">
+      <h2 id="eval-title">Interactive Compliance Evaluator</h2>
+      <div class="checks-row">
+        <label><input type="checkbox" data-service-toggle="edge-gateway" checked> Edge API Gateway</label>
+        <label><input type="checkbox" data-service-toggle="managed-postgres" checked> Managed Postgres</label>
+        <label><input type="checkbox" data-service-toggle="redis-cache"> Redis Semantic Cache</label>
+        <label><input type="checkbox" data-service-toggle="qdrant-vector"> Qdrant Vector DB</label>
+        <label><input type="checkbox" data-service-toggle="llm-gpu"> LLM Inference GPU</label>
+      </div>
+      <div class="toolbar">
+        <label>Region:
+          <select id="region-select">
+            <option value="eu-central">eu-central (GDPR strict)</option>
+            <option value="us-east">us-east</option>
+            <option value="ap-south">ap-south</option>
+          </select>
+        </label>
+        <label>Budget ($/mo):
+          <input id="budget-input" type="number" value="450" min="10">
+        </label>
+        <button id="run-sample-audit" type="button" class="btn-primary">Run Audit</button>
+      </div>
+      <div id="audit-output"></div>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask ShieldSec Peer Auditor</h2>
+      <p>Evaluate any cloud stack against compliance standards, inspect findings, or record a simulated attestation receipt.</p>
+      <p class="assistant-note muted">Your messages and this page's audit data go only to the LLM provider you select below. Irreversible attestations always ask for explicit confirmation.</p>
+      <p id="assistant-status" role="status">Connecting ShieldSec runtime...</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

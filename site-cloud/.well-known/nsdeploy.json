@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "cloud_architect",
+      "front_man": "cloud_architect_assistant",
+      "aliases": [
+        "cloud_architect",
+        "cloud_architect_assistant"
+      ],
+      "url": "cloud_architect"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

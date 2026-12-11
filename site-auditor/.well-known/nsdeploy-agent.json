@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "sec_auditor",
+  "front_man": "sec_auditor_assistant",
+  "available": false,
+  "reason": "Static Open Agentic Web site; browser runtime executes locally without server-side LLM calls."
+}

@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "sec_auditor"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}
