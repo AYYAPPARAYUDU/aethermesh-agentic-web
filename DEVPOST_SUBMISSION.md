@@ -60,15 +60,17 @@ AetherMesh consists of two independent, spec-compliant Open Agentic Web sites:
 
 ---
 
-### Required Human Steps Before Clicking "Submit Project" on Devpost
-1. **Deploy Both Sites Live to HTTPS (e.g., Vercel):**
-   - Deploy `site-auditor/` first and copy its `https://<auditor-domain>.vercel.app` URL.
-   - Replace the 4 `http://127.0.0.1:8091` references in `site-cloud/` (`js/cloud-data.js`, `cloud_architect.hocon`, `agent-manifest.json`), re-run `build_network.mjs` + `node --test`, and deploy `site-cloud/`.
-2. **Push to a Public GitHub Repository:**
-   - Upload `aethermesh-agentic-web/` (with updated HTTPS peer URLs) to a public GitHub repo under your account.
-3. **Upload Demo Video to YouTube (< 2 minutes):**
-   - Upload the recorded demo video at `videos/aethermesh-open-agentic-web-demo.webm` (kept under 2 minutes, unlisted or public on YouTube as required by Devpost).
-4. **Paste Links & Screenshots into Devpost:**
-   - Live Try-It Link: your deployed `https://<cloud-domain>.vercel.app` URL
-   - GitHub Repo Link & YouTube Demo Link
-   - Upload screenshots from our verification run (`cloud-initial.png`, `cloud-active.png`, `cloud-assistant.png`, `auditor-top.png`).
+### Published Production URLs (Already Live!)
+- **Primary Site (Try-It URL):** `https://aethermesh-cloud-studio.vercel.app`
+- **Peer Compliance Auditor Site:** `https://shieldsec-peer-auditor.vercel.app`
+- **Public GitHub Repository:** `https://github.com/AYYAPPARAYUDU/aethermesh-agentic-web`
+
+### Remaining Quick Human Steps Before Clicking "Submit Project" on Devpost
+1. **Upload Demo Video to YouTube (< 2 minutes):**
+   - Upload the recorded live demo video (`aethermesh-open-agentic-web-live-demo.webm`) as Public or Unlisted on YouTube.
+2. **Paste Links & Screenshots into Devpost (`https://cognizant-agenticweb.devpost.com/`):**
+   - **Live Try-It Link:** `https://aethermesh-cloud-studio.vercel.app`
+   - **GitHub Repository Link:** `https://github.com/AYYAPPARAYUDU/aethermesh-agentic-web`
+   - **YouTube Demo Link:** paste your uploaded YouTube URL
+   - **Screenshots:** upload `live-cloud-initial.png`, `live-cloud-active.png`, `live-cloud-assistant.png`, and `live-auditor.png`.
+   - **Text Fields:** copy-paste Project Name, Elevator Pitch, Tags, Inspiration, What It Does, How We Built It, Challenges, and What's Next from above.

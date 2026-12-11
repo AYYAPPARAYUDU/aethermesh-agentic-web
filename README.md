@@ -2,6 +2,10 @@
 
 > Two interoperable, browser-native **Open Agentic Web (MVP Spec 0.3)** websites that collaborate directly in the visitor's browser over CORS — combining interactive Cloud & AI architecture design (**AetherMesh Cloud Architect Studio**) with independent compliance & FinOps auditing (**ShieldSec Peer Compliance Auditor**).
 
+- **Live Primary Studio:** https://aethermesh-cloud-studio.vercel.app
+- **Live Peer Auditor:** https://shieldsec-peer-auditor.vercel.app
+- **Public Repository:** https://github.com/AYYAPPARAYUDU/aethermesh-agentic-web
+
 Built for **The Open Agentic Web Challenge** (Cognizant AI Lab × MIT Media Lab NANDA × Mozilla × AWS).
 
 ---
