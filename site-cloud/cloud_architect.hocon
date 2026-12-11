@@ -22,7 +22,7 @@
     },
 
     "link_labels": {
-        "http://127.0.0.1:8091/sec_auditor": "ShieldSec Peer Compliance Auditor"
+        "https://shieldsec-peer-auditor.vercel.app/sec_auditor": "ShieldSec Peer Compliance Auditor"
     },
 
     "commondefs": {
@@ -85,13 +85,13 @@ You are the assistant on {site_name}. You help engineers design cloud & AI stack
 How to work:
 - Always call website_get_cloud_state before discussing available services, stack prices, or current deployment state.
 - Delegate to finops_specialist when the visitor asks for cost optimization, regional trade-offs, or cache sizing advice.
-- For SOC2, GDPR, OWASP API, or security compliance reviews, ask the partner http://127.0.0.1:8091/sec_auditor with the stack service names, region, budgetUsd, and monthlyTotalUsd.
+- For SOC2, GDPR, OWASP API, or security compliance reviews, ask the partner https://shieldsec-peer-auditor.vercel.app/sec_auditor with the stack service names, region, budgetUsd, and monthlyTotalUsd.
 {partner_rules}
 {cruse_rules}
 """,
             "tools": [
                 "finops_specialist",
-                "http://127.0.0.1:8091/sec_auditor"
+                "https://shieldsec-peer-auditor.vercel.app/sec_auditor"
             ]
         },
         {

@@ -96,5 +96,5 @@ export class CloudData {
     }
   };
 
-  static PEER_AUDITOR_URL = "http://127.0.0.1:8091/sec_auditor";
+  static PEER_AUDITOR_URL = "https://shieldsec-peer-auditor.vercel.app/sec_auditor";
 }
