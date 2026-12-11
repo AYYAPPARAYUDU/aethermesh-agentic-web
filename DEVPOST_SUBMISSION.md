@@ -64,13 +64,12 @@ AetherMesh consists of two independent, spec-compliant Open Agentic Web sites:
 - **Primary Site (Try-It URL):** `https://aethermesh-cloud-studio.vercel.app`
 - **Peer Compliance Auditor Site:** `https://shieldsec-peer-auditor.vercel.app`
 - **Public GitHub Repository:** `https://github.com/AYYAPPARAYUDU/aethermesh-agentic-web`
+- **YouTube Demo Video:** `https://youtu.be/Kjh-GbXA9zk`
 
 ### Remaining Quick Human Steps Before Clicking "Submit Project" on Devpost
-1. **Upload Demo Video to YouTube (< 2 minutes):**
-   - Upload the recorded live demo video (`aethermesh-open-agentic-web-live-demo.webm`) as Public or Unlisted on YouTube.
-2. **Paste Links & Screenshots into Devpost (`https://cognizant-agenticweb.devpost.com/`):**
+1. **Paste Links & Screenshots into Devpost (`https://cognizant-agenticweb.devpost.com/`):**
    - **Live Try-It Link:** `https://aethermesh-cloud-studio.vercel.app`
    - **GitHub Repository Link:** `https://github.com/AYYAPPARAYUDU/aethermesh-agentic-web`
-   - **YouTube Demo Link:** paste your uploaded YouTube URL
+   - **YouTube Demo Link:** `https://youtu.be/Kjh-GbXA9zk`
    - **Screenshots:** upload `live-cloud-initial.png`, `live-cloud-active.png`, `live-cloud-assistant.png`, and `live-auditor.png`.
    - **Text Fields:** copy-paste Project Name, Elevator Pitch, Tags, Inspiration, What It Does, How We Built It, Challenges, and What's Next from above.
